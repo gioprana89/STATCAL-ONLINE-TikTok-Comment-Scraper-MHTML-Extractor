@@ -1,0 +1,9 @@
+streamlit>=1.40
+pandas>=2.0
+matplotlib>=3.8
+openpyxl>=3.1
+beautifulsoup4>=4.12
+lxml>=5.0
+python-dateutil>=2.9
+playwright>=1.50
+Pillow>=10.0

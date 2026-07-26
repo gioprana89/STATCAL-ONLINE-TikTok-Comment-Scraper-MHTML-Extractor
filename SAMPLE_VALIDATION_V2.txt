@@ -1,0 +1,24 @@
+STATCAL ONLINE - TikTok Comment Scraper & MHTML Extractor V2
+VALIDATION USING THE UPLOADED TIKTOK MHTML FILE
+============================================================
+
+Source file: Direktorat Jenderal Pajak (@ditjenpajakri) _ TikTok(1).mhtml
+Video ID: 7665290835118001428
+Video author username: ditjenpajakri
+Video description: Apa benar Babinsa Ikut Buru Data Pajak? Yuk simak pernyataan berikut! 😁
+Displayed video likes: 137
+Displayed video comments: 31
+Displayed video favorites: 19
+
+Comment Elements Detected: 26
+Comments Extracted Before Deduplication: 26
+Comments Retained: 26
+Top-level Comments: 26
+Replies: 0
+Comments with Identifiers: 26
+Comments with Likes: 8
+Total Displayed Comment Likes: 29
+Maximum Displayed Comment Likes: 12
+Duplicate Records Removed: 0
+
+RESULT: PASSED. The newer TikTok MHTML layout was detected, including unlabelled relative times, aria-label like counts, profile links, and generated stable comment identifiers.
